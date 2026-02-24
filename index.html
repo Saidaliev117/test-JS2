@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+<form class="form">
+    <input type="text" name="name" placeholder="PRODUCT" >
+    <input type="text" name="job" placeholder="CATEGORIES" >
+    <input type="text" name="age" placeholder="PRICE" >
+    <input type="text" name="salary" placeholder="QTY" >
+    <select name="status">
+        <option value="true">Active</option>
+        <option value="false">Inactive</option>
+    </select>
+    <button class="submit" type="submit">Add User</button>
+</form>
+<button id="deleteSelected">Delete Selected</button>
+<table>
+    <thead>
+        <tr>
+            <th><input type="checkbox" id="selectAll"></th>
+            <th>PRODUCT DETAL</th>
+            <th>CATEGORIES</th>
+            <th>PRICE</th>
+            <th>QTY</th>
+            <th>STATUS</th>
+            <th>ACTION</th>
+        </tr>
+    </thead>
+    <tbody class="box"></tbody>
+</table>
+<dialog id="infoDialog">
+    <div id="infoContent"></div>
+    <button id="closeDialog">Close</button>
+</dialog>
+<script src="js.js"></script>
+</body>
+</html>
